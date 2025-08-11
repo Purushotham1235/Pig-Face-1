@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pig Emoji</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pig-main">
+        <div class="pig-ear left-ear"></div>
+        <div class="pig-ear right-ear"></div>
+        <div class="pig-face">
+            <div class="pig-eye left-eye"></div>
+            <div class="pig-eye right-eye"></div>
+            <div class="pig-nose">
+                <div class="nostril left-nostril"></div>
+                <div class="nostril right-nostril"></div>
+            </div>
+            <div class="pig-mouth"></div>
+        </div>
+    </div>
+</body>
+</html>
